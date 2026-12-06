@@ -183,9 +183,7 @@ func buildFrame(channels [][]int32, blockSize int, format PCMFormat) *frame.Fram
 	subframes := make([]*frame.Subframe, nChannels)
 	for ch := range nChannels {
 		subframes[ch] = &frame.Subframe{
-			SubHeader: frame.SubHeader{
-				Pred: frame.PredVerbatim,
-			},
+			Pred:     frame.PredVerbatim,
 			Samples:  channels[ch],
 			NSamples: blockSize,
 		}
