@@ -31,5 +31,8 @@ packages:
   # Every other tool limen requires comes from the import, at the versions
   # this limen pins: a limen bump changes that file, never this list
   # (book/tooling.md).
-  - name: Tyrrrz/FFmpegBin@9.1
+  - name: packcloser/testbin/ffmpeg@v0.6.0
+    registry: local
+  - name: packcloser/testbin/flac@v0.6.0
+    registry: local
   - import: ../.limen/hermetic.yaml
