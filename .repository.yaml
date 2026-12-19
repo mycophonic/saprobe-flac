@@ -1,0 +1,11 @@
+description: "Pure Go FLAC streaming decoder and encoder: a PCM API over mycophonic/flac, 4 to 32 bits, up to 8 channels"
+topics:
+  - audio
+  - codec
+  - decoder
+  - encoder
+  - flac
+  - go
+  - golang
+  - pure-go
+  - streaming
