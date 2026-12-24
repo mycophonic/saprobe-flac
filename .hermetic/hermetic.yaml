@@ -33,6 +33,6 @@ packages:
   # (book/tooling.md).
   - name: packcloser/testbin/ffmpeg@v0.7.1
     registry: local
-  - name: packcloser/testbin/flac@v0.6.0
+  - name: packcloser/testbin/flac@v0.7.1
     registry: local
   - import: ../.limen/hermetic.yaml
